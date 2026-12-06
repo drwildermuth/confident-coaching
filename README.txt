@@ -1,0 +1,1 @@
+Extract all files and open index.html. For GitHub Pages, upload the extracted contents at the repository root, including .nojekyll and assets. Review recovery-report.json and obtain permission before publishing.

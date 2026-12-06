@@ -1,0 +1,37 @@
+{
+  "title": "Confident Safety Coaching for Service Managers: Addressing Technician Behaviors",
+  "lessons": 5,
+  "blocks": 104,
+  "quizzes": 7,
+  "assets": 13,
+  "externalLinks": 0,
+  "missing": [],
+  "unsupported": [
+    "interactive / flashcard",
+    "interactive / sorting",
+    "divider / continue",
+    "interactive / flashcard",
+    "interactive / process",
+    "divider / continue",
+    "interactive / process",
+    "interactive / flashcard",
+    "interactive / sorting",
+    "divider / continue",
+    "interactive / process",
+    "interactive / flashcard",
+    "interactive / sorting",
+    "interactive / timeline",
+    "divider / continue",
+    "MULTIPLE_CHOICE / undefined",
+    "MULTIPLE_CHOICE / undefined",
+    "MULTIPLE_CHOICE / undefined",
+    "FILL_IN_THE_BLANK / undefined"
+  ],
+  "changes": [
+    "Some images lack source alt text; review accessibility.",
+    "tabs displayed as expandable panels."
+  ],
+  "limitations": [
+    "External links not verified. No SCORM tracking. Session-only progress. Visual reconstruction, not exact Rise appearance. Review all content and accessibility before publishing."
+  ]
+}
